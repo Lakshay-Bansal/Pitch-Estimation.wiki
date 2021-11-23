@@ -18,20 +18,28 @@ Documentation for some useful python library those are used in project:
 3. [scipy.signal.find_peaks](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.find_peaks.html)
 4. [scipy.signal.correlate](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.correlate.html)
 
-## Steps
+## Algorithm
 1. Frames from speech signal are generate, the total number of generated frames is given by the formula:
 
             Total Frames = Length(speech) // Length(winSize), where speech and winSize are discrete signals.
 
 2. The energy of each frame is calculated by signal energy discrete time.
-![Energy of Discrete Signal](https://drive.google.com/file/d/1Gsgx3d-ZKhZ28BZlmRV7TXB8TiShTUej/view?usp=sharing)
+
+![Energy of Discrete Signal](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/energy.JPG)
 
 3. The energy of frames is normalised with the maximum frame energy among all frames. And if the normalised frame energy is above the threshold value then it is classified as the voiced otherwise as an unvoiced frame.
 
 4. Then autocorrelation function for voiced frame is calculated and the time period of autocorrelation function is used to calculate the pitch of frame.
 
-## Autocorrelation Function
+### Autocorrelation Function
+Autocorrelation is calculated using below formula:
+ 
+![Autocorrelation](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/ACF.JPG)
 
+Properties of Autocorrelation function are:
+1. It is an even function; i.e., ɸ(k) = ɸ (-k). 
+2. It attains its maximum value at k = 0; i.e., |ɸ(k)| < ɸ(0) for all k. 
+3. The quantity ɸ(0) is equal to the energy for deterministic signals or the average power for random or periodic signals.
 
 ## Application
 Pitch Estimation have several applications from voice recognition to Detection of background noise in industry. Spoken word consist of alphabets
