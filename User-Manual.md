@@ -20,6 +20,13 @@ If the file is read successfully then it will print the sampling frequency of th
 
 * And also ask the user to provide a frame number whose plot he/she want to see. Plot have frame, its autocorrelation with marked peaks. Plot will be drawn if the corresponding frame number is voiced.
 
+### Step 3:
+
+![Output](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/S4.JPG)
+
+* It will ask for the address where you want store the generate pitch output file.
+
+* Then it ask for the format in which you want to save the file whether in .csv or in .txt file.
 
 ## Result Obtained from Program:
 
