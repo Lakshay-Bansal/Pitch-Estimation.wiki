@@ -30,3 +30,13 @@ If the file is read successfully then it will print the sampling frequency of th
 
 ## Result Obtained from Program:
 
+### Spectrum of Sound Waves:
+![Spectrum](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/Spec1.png)
+![Spect2](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/Spectrum.png)
+
+### Normalized Energy plot of frames Speech:
+![Frame Energy](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/FE2.png)
+![Frame Energy 2](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/FE.png)
+
+### Autocorrelation plot for voiced frame
+![ACF](https://github.com/Lakshay-Bansal/Pitch-Estimation/blob/main/wiki_Images/ACF2.png)
