@@ -13,11 +13,22 @@ detection.
 The first step is to divide the given speech signal into 10-20ms blocks of speech frames. Then calculate the energy of each obtained frame to distinguish whether they are voiced or unvoiced. Pitches are estimated from auto correlation sequence of only voiced frame. The pitch period can be computed by finding the time lag corresponds to the second largest peak from the central peak of autocorrelation sequence. The peaks can be found by simple peak picking algorithm.
 
 Documentation for some useful python library those are used in project:
-1. [scipy.signal.correlate](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.correlate.html)
+1. [Pandas](https://pandas.pydata.org/docs/reference/frame.html)
+2. [Numpy](https://numpy.org/doc/stable/user/whatisnumpy.html)
+3. [scipy.signal.find_peaks](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.find_peaks.html)
+4. [scipy.signal.correlate](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.correlate.html)
 
+## Steps
+1. Frames from speech signal are generate, the total number of generated frames is given by the formula:
 
+            Total Frames = Length(speech) // Length(winSize), where speech and winSize are discrete signals.
 
-# Steps
+2. The energy of each frame is calculated by signal energy discrete time.
+![Energy of Discrete Signal](https://drive.google.com/file/d/1Gsgx3d-ZKhZ28BZlmRV7TXB8TiShTUej/view?usp=sharing)
+
+3. The energy of frames is normalised with the maximum frame energy among all frames. And if the normalised frame energy is above the threshold value then it is classified as the voiced otherwise as an unvoiced frame.
+
+4. Then autocorrelation function for voiced frame is calculated and the time period of autocorrelation function is used to calculate the pitch of frame.
 
 ## Autocorrelation Function
 
